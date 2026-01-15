@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prasanth P R | Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#home" class="logo">Prasanth P R<span class="dot">.</span></a>
+
+            <ul class="nav-list">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#contact" class="nav-link button-primary">Contact Me</a></li>
+            </ul>
+
+            <div class="mobile-menu-btn">
+                <i class="ph ph-list"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <span class="greeting">Hello, I'm</span>
+                    <h1 class="hero-title">Prasanth P R</h1>
+                    <h2 class="hero-subtitle">I am a <span class="typing-text"></span></h2>
+                    <p class="hero-description">
+                        Detail-oriented Full Stack Developer with experience in designing and deploying end-to-end web
+                        applications using Java, Spring Boot, and modern frontend technologies. Strong problem-solving
+                        skills with a background in system thinking.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View Work <i class="ph ph-arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/Prasanth-prasa" target="_blank" aria-label="GitHub"><i
+                                class="ph ph-github-logo"></i></a>
+                        <a href="https://linkedin.com/in/prasanth-p-r-a13b2519a" target="_blank"
+                            aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                        <a href="mailto:prasanthprasa4@gmail.com" aria-label="Email"><i
+                                class="ph ph-envelope-simple"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-up delay-200">
+                    <div class="blob-wrapper">
+                        <div class="blob"></div>
+                    </div>
+                    <!-- Profile Image Section -->
+                    <div class="profile-container">
+                        <div class="profile-wrapper">
+                            <!-- Replace 'https://via.placeholder.com/400' with your actual image path e.g., 'assets/profile.jpg' -->
+                            <img src="profilephoto/photoone.jpeg" alt="Prasanth P R" class="profile-photo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Components: Separation for seamless scrolling -->
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <h2 class="section-title">Technical Skills</h2>
+                    <p class="section-subtitle">technologies & tools I work with</p>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Backend -->
+                    <div class="skill-category card fade-in-up delay-100">
+                        <div class="category-header">
+                            <i class="ph ph-server"></i>
+                            <h3>Backend</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>Java</li>
+                            <li>Spring Boot</li>
+                            <li>Spring Security</li>
+                            <li>JPA / Hibernate</li>
+                            <li>REST APIs</li>
+                        </ul>
+                    </div>
+
+                    <!-- Frontend -->
+                    <div class="skill-category card fade-in-up delay-200">
+                        <div class="category-header">
+                            <i class="ph ph-code"></i>
+                            <h3>Frontend</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>HTML5 & CSS3</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>Thymeleaf</li>
+                            <li>Tailwind CSS</li>
+                        </ul>
+                    </div>
+
+                    <!-- Database & Tools -->
+                    <div class="skill-category card fade-in-up delay-300">
+                        <div class="category-header">
+                            <i class="ph ph-database"></i>
+                            <h3>Database & Testing</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>MySQL</li>
+                            <li>MongoDB</li>
+                            <li>JUnit 5</li>
+                            <li>Mockito</li>
+                            <li>Git / GitHub</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <h2 class="section-title">Featured Projects</h2>
+                    <p class="section-subtitle">Real-world applications I've built</p>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card fade-in-up delay-100">
+                        <div class="project-content">
+                            <div class="project-top">
+                                <h3 class="project-title">Movie Ticket Booking System</h3>
+                                <div class="project-tags">
+                                    <span>Java</span>
+                                    <span>Spring Boot</span>
+                                    <span>MySQL</span>
+                                </div>
+                            </div>
+                            <p class="project-desc">
+                                A full-stack application for online ticket booking with real-time seat selection and
+                                locking.
+                                Features role-based auth (Admin/User), PayPal payment integration, and email
+                                notifications.
+                            </p>
+                            <div class="project-links">
+                                <a href="#" class="link-text">View Code <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card fade-in-up delay-200">
+                        <div class="project-content">
+                            <div class="project-top">
+                                <h3 class="project-title">KaddysShop E-commerce</h3>
+                                <div class="project-tags">
+                                    <span>Spring Boot</span>
+                                    <span>HTML/CSS</span>
+                                    <span>Session Handling</span>
+                                </div>
+                            </div>
+                            <p class="project-desc">
+                                E-commerce web app with product listing, cart management, and order systems.
+                                Implements secure user authentication, session handling, and full CRUD for product
+                                management.
+                            </p>
+                            <div class="project-links">
+                                <a href="#" class="link-text">View Code <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card fade-in-up delay-300">
+                        <div class="project-content">
+                            <div class="project-top">
+                                <h3 class="project-title">DreamHome Real Estate</h3>
+                                <div class="project-tags">
+                                    <span>Hibernate</span>
+                                    <span>MVC</span>
+                                    <span>Thymeleaf</span>
+                                </div>
+                            </div>
+                            <p class="project-desc">
+                                Property listing and management platform. Allows searching and filtering properties by
+                                location and type.
+                                Built using Backend APIs with MVC architecture and server-side rendering.
+                            </p>
+                            <div class="project-links">
+                                <a href="#" class="link-text">View Code <i class="ph ph-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Education Section -->
+        <section id="experience" class="bg-alt section">
+            <div class="container">
+                <div class="split-layout">
+                    <!-- Professional Exp -->
+                    <div class="split-col fade-in-up">
+                        <h3 class="col-title"><i class="ph ph-briefcase"></i> Experience</h3>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">Feb 2022 - May 2024</div>
+                            <h4 class="timeline-role">Desk & PLC Operator</h4>
+                            <h5 class="timeline-company">Chennai Radha Engineering Works</h5>
+                            <ul class="timeline-list">
+                                <li>Monitored and tracked operational data using system dashboards.</li>
+                                <li>Coordinated with cross-functional teams to resolve identified problems.</li>
+                                <li>Ensured safety compliance and operational accuracy following SOPs.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="split-col fade-in-up delay-200">
+                        <h3 class="col-title"><i class="ph ph-graduation-cap"></i> Education</h3>
+
+                        <div class="timeline-item">
+                            <div class="timeline-date">2017 - 2021</div>
+                            <h4 class="timeline-role">Bachelor of Engineering</h4>
+                            <h5 class="timeline-company">Jeppiaar Maamallan Engineering College</h5>
+                            <p class="timeline-detail">Electrical and Electronics Engineering</p>
+                            <span class="grade-badge">74% Grade</span>
+                        </div>
+
+                        <div class="timeline-item">
+                            <h4 class="timeline-role">Certifications</h4>
+                            <ul class="timeline-list">
+                                <li>Full Stack Development Certification</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container small-container">
+                <div class="text-center fade-in-up">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Interested in working together? Let's connect.</p>
+                </div>
+
+                <div class="contact-card card fade-in-up delay-100">
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="ph ph-envelope-simple"></i></div>
+                            <div>
+                                <label>Email</label>
+                                <a href="mailto:prasanthprasa4@gmail.com">prasanthprasa4@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="ph ph-phone"></i></div>
+                            <div>
+                                <label>Phone</label>
+                                <a href="tel:+918248741818">+91-8248741818</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon-box"><i class="ph ph-map-pin"></i></div>
+                            <div>
+                                <label>Location</label>
+                                <span>Chennai, Tamil Nadu, India</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2024 Prasanth P R.</p>
+            <div class="footer-socials">
+                <a href="#"><i class="ph ph-github-logo"></i></a>
+                <a href="#"><i class="ph ph-linkedin-logo"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
