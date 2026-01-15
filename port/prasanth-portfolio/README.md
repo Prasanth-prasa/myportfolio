@@ -69,6 +69,8 @@ To run this project locally, you don't need to install any dependencies (like No
 **Prasanth P R**
 -   LinkedIn: [Prasanth P R](https://linkedin.com/in/prasanth-p-r-a13b2519a)
 -   GitHub: [Prasanth-prasa](https://github.com/Prasanth-prasa)
+-   live link: https://prasanth-portfolio-fresher.netlify.app/
 
 ---
 *Built with ❤️ using HTML, CSS, and JavaScript.*
+
